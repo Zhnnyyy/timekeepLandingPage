@@ -8,6 +8,13 @@ Public Next.js landing page for the **LBRDC Timekeeping** enterprise ecosystem (
 - `/terms-of-service` — Enterprise Terms of Service.
 - `/robots.txt` & `/sitemap.xml` — Search engine & verification crawler metadata.
 
+## Running with Docker Compose
+```bash
+cp .env.example .env
+# Edit .env with your domain, support email, and optional HOST_PORT (default 3000)
+docker compose up -d --build
+```
+
 ## Running Locally
 ```bash
 npm install
